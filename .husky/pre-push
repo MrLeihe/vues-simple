@@ -1,0 +1,19 @@
+branch="$(git symbolic-ref --quiet --short HEAD 2>/dev/null || true)"
+
+if [ -z "$branch" ]; then
+  echo "Skipping pre-push checks: unable to determine current branch"
+  exit 0
+fi
+
+case "$branch" in
+  release/*)
+    ;;
+  *)
+    echo "Skipping pre-push checks on branch: $branch"
+    exit 0
+    ;;
+esac
+
+echo "Running pre-push checks..."
+pnpm test
+pnpm build

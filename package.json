@@ -1,0 +1,22 @@
+{
+  "name": "vue3-simple",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "test": "vue-tsc --noEmit",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/tsconfig": "^0.7.0",
+    "husky": "^9.1.7",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.1",
+    "vue-tsc": "^2.2.4"
+  }
+}
